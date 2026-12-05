@@ -232,8 +232,8 @@ with col_a:
 
 with col_b:
     st.write("علي حسن")
-    st.link_button("Telegram: @E12_en", "https://t.me/E12_en")
+    st.link_button("Telegram: @E12_en", "https://t.me/E12_er")
 
 with col_c:
     st.write("سيد فؤاد")
-    st.link_button("Telegram: @F2004_w", "https://t.me/F2004_w")
+    st.link_button("Telegram: @F2004_w", "https://t.me/F2004_u")
