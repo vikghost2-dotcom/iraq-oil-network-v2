@@ -240,7 +240,7 @@ with col_c:
     
 with col_d:
     st.write("سجاد حيدر")
-    st.link_button("Telegram: @A_SDE", "https://t.me/A_SDE")
+    st.link_button("Telegram: @kkggvip", "https://t.me/kkggvip")
 
 
     
