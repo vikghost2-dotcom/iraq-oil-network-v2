@@ -224,7 +224,7 @@ else:
 st.divider()
 st.subheader("فريق التطوير")
 
-col_a, col_b, col_c = st.columns(3)
+col_a, col_b, col_c, col_d = st.columns(4)
 
 with col_a:
     st.write("حسين الأسدي")
@@ -232,8 +232,15 @@ with col_a:
 
 with col_b:
     st.write("علي حسن")
-    st.link_button("Telegram: @E12_en", "https://t.me/E12_er")
+    st.link_button("Telegram: @E12_er", "https://t.me/E12_er")
 
 with col_c:
     st.write("سيد فؤاد")
-    st.link_button("Telegram: @F2004_w", "https://t.me/F2004_u")
+    st.link_button("Telegram: @F2004_u", "https://t.me/F2004_u")
+    
+with col_d:
+    st.write("سجاد حيدر")
+    st.link_button("Telegram: @E12_e", "https://t.me/E12_e")
+
+
+    
